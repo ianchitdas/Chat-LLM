@@ -10,6 +10,13 @@ A cross-platform mobile and web LLM chat application built with React Native, Ex
 - **Code Quality:** Configured with ESLint (`eslint.config.js`) for consistent formatting and linting.
 
 
+## Tech Stack
+
+- **Framework:** [React Native](https://reactnative.dev/) & [Expo](https://expo.dev/)
+- **Navigation:** [Expo Router](https://docs.expo.dev/router/introduction/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Linting:** [ESLint](https://eslint.org/)
+
 ## Project Structure
 
 ```text
